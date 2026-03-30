@@ -1,0 +1,147 @@
+{
+  "uuid": "b992b1f9b3c01cc703e67accb669e4a0",
+  "path": "Offline/RJ45_Tester_B",
+  "name": "RJ45_Tester_B",
+  "content": "",
+  "created_at": "2026-03-01 14:17:15",
+  "updated_at": "2026-03-02 00:53:44",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "7e058bb7228e7b5165b45eef6410aa57",
+      "title": "Sheet_1",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "a46c65b67a8444a3ae5e31d9cfd2b646": 1,
+        "cf6eca9c9efe444882712b3d5cec1885": 9,
+        "143ffec639f94a41943781acf40425d8": 8
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "LED-0603_G",
+          9,
+          "LED0603_GREEN",
+          "LED1,LED2,LED3,LED4,LED5,LED6,LED7,LED8,LED9",
+          {
+            "Manufacturer Part": "19-217/GHC-YR1S2/3T",
+            "Manufacturer": "EVERLIGHT(台湾亿光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C72043"
+          }
+        ],
+        [
+          "HC-RJ45-058-1-4",
+          1,
+          "RJ45-TH_HC-RJ45-058-1-4",
+          "RJ2",
+          {
+            "Manufacturer Part": "HC-RJ45-058-1-4",
+            "Manufacturer": "HCTL(华灿天禄)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C3000196"
+          }
+        ],
+        [
+          "SS14-SOD323",
+          8,
+          "SOD-323_L1.7-W1.3-LS2.7-FD",
+          "U1,U2,U3,U4,U5,U6,U7,U8",
+          {
+            "Manufacturer Part": "SS14-SOD323",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900013876"
+          }
+        ]
+      ],
+      "updateTime": 1772347961,
+      "createTime": 1772345836,
+      "histories": [],
+      "created_at": "2026-03-01 14:17:16",
+      "updated_at": "2026-03-01 14:52:41"
+    },
+    {
+      "uuid": "23841bb5baf657ddee00127bdd2f744c",
+      "puuid": "b992b1f9b3c01cc703e67accb669e4a0",
+      "title": "PCB_RJ45_Tester_B",
+      "filename": "PCB_RJ45_Tester_B.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "7b706fa666744f94a830dffb572df5db": 9,
+        "99f031ef5ff5484e89ea67344fc362b9": 1,
+        "ba9bffdcf8b34dcd850516172f909e8d": 8
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "LED-0603_G",
+          9,
+          "LED0603_GREEN",
+          "LED1,LED2,LED3,LED4,LED5,LED6,LED7,LED8,LED9",
+          {
+            "Manufacturer Part": "19-217/GHC-YR1S2/3T",
+            "Manufacturer": "EVERLIGHT(台湾亿光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C72043"
+          }
+        ],
+        [
+          "HC-RJ45-058-1-4",
+          1,
+          "RJ45-TH_HC-RJ45-058-1-4",
+          "RJ2",
+          {
+            "Manufacturer Part": "HC-RJ45-058-1-4",
+            "Manufacturer": "HCTL(华灿天禄)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C3000196"
+          }
+        ],
+        [
+          "SS14-SOD323",
+          8,
+          "SOD-323_L1.7-W1.3-LS2.7-FD",
+          "U1,U2,U3,U4,U5,U6,U7,U8",
+          {
+            "Manufacturer Part": "SS14-SOD323",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900013876"
+          }
+        ]
+      ],
+      "updateTime": 1772384024,
+      "createTime": 1772347737,
+      "histories": [],
+      "created_at": "2026-03-01 14:48:57",
+      "updated_at": "2026-03-02 00:53:44"
+    }
+  ],
+  "sort": [
+    "db639c1288139a75076d4e39d20f7920",
+    "40356475eeebd04d63f2224dc42a5d6c"
+  ],
+  "title": "RJ45_Tester_B",
+  "foldername": "RJ45_Tester_B",
+  "schfilename": "RJ45_Tester_B.json",
+  "schfilemtime": 1772347961837
+}

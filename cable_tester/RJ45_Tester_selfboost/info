@@ -1,0 +1,370 @@
+{
+  "uuid": "6f7b44db7d60e46c4a23209ab513194a",
+  "path": "Offline/RJ45_Tester_selfboost",
+  "name": "RJ45_Tester_selfboost",
+  "content": "",
+  "created_at": "2026-03-21 12:59:05",
+  "updated_at": "2026-03-30 21:39:25",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "5cc0a8f753268327ee97c34a4730bb1c",
+      "title": "SCH",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "a46c65b67a8444a3ae5e31d9cfd2b646": 1,
+        "bb009484ef804a24ac5d18c54b249586": 15,
+        "cf6eca9c9efe444882712b3d5cec1885": 10,
+        "674e46ca0c9e427a97dd59881342c603": 1,
+        "bf338466d4da4265864320b6ba89cbe3": 1,
+        "24480cd69cee4b93b9c685cc8985dec3": 1,
+        "24eeb2ceca08480b92b847b6a310acda": 7,
+        "8518e419f2df45eebf4b5844d69bfe59": 1,
+        "143ffec639f94a41943781acf40425d8": 8,
+        "42572ee0494b4ec9a55544d21957443a": 1,
+        "ae739fe658f641f3a0e6ec9c243a2296": 2,
+        "3ec77201bbcd4ecd8722658d581a4e60": 1,
+        "2c54cc9998ef44f48aeeee425ef7959d": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "1u",
+          5,
+          "C0603",
+          "C1,C2,C3,C6,C7",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10u",
+          1,
+          "C0603",
+          "C4",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "20n",
+          1,
+          "C0603",
+          "C5",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "HDR-F-2.54_1x2",
+          1,
+          "HDR-F-2.54_1X2",
+          "H1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C49661"
+          }
+        ],
+        [
+          "LED-0603_G",
+          10,
+          "LED0603_GREEN",
+          "LED1,LED2,LED3,LED4,LED5,LED6,LED7,LED8,LED9,LED10",
+          {
+            "Manufacturer Part": "19-217/GHC-YR1S2/3T",
+            "Manufacturer": "EVERLIGHT(台湾亿光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C72043"
+          }
+        ],
+        [
+          "轻触开关4*4*2",
+          1,
+          "SW-SMD_L5.2-W5.2-P3.70-LS6.4",
+          "ON1",
+          {
+            "Manufacturer Part": "轻触开关4*4*2",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900018876"
+          }
+        ],
+        [
+          "AO3400",
+          1,
+          "SOT-23-3_L2.9-W1.3-P1.90-LS2.6-BR",
+          "Q2",
+          {
+            "Manufacturer Part": "AO3400",
+            "Manufacturer": "TRR(明德微)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C2997136"
+          }
+        ],
+        [
+          "1k",
+          4,
+          "R0603",
+          "R1,R2,R16,R23",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "2k4",
+          9,
+          "R0603",
+          "R3,R4,R5,R6,R7,R8,R9,R10,R11",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "0R",
+          1,
+          "R0603",
+          "R12",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "47k",
+          1,
+          "R0603",
+          "R15",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "HC-RJ45-058-1-4",
+          1,
+          "RJ45-TH_HC-RJ45-058-1-4",
+          "RJ1",
+          {
+            "Manufacturer Part": "HC-RJ45-058-1-4",
+            "Manufacturer": "HCTL(华灿天禄)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C3000196"
+          }
+        ],
+        [
+          "MTP315-1104S2",
+          1,
+          "HDR-TH_4P-P1.27-V-M",
+          "SWIM1",
+          {
+            "Manufacturer Part": "MTP315-1104S2",
+            "Manufacturer": "MINTRON(明硕)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5142375"
+          }
+        ],
+        [
+          "5819",
+          2,
+          "SOD-123_L2.7-W1.7-LS3.8-RD",
+          "U1,U6",
+          {
+            "Manufacturer Part": "1N5819/SOD-123",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900010912"
+          }
+        ],
+        [
+          "SS14-SOD323",
+          8,
+          "SOD-323_L1.7-W1.3-LS2.7-FD",
+          "U2,U3,U4,U8,U9,U10,U11,U12",
+          {
+            "Manufacturer Part": "SS14-SOD323",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900013876"
+          }
+        ],
+        [
+          "CD4017",
+          1,
+          "SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL",
+          "U5",
+          {
+            "Manufacturer Part": "CD4017BM96",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C11349"
+          }
+        ],
+        [
+          "S003F3U6",
+          1,
+          "UFQFPN-20_L3.0-W3.0-P0.50-TL",
+          "U7",
+          {
+            "Manufacturer Part": "STM8S003F3U6TR",
+            "Manufacturer": "ST(意法半导体)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C35556"
+          }
+        ],
+        [
+          "MTP315-1103S2",
+          1,
+          "HDR-TH_3P-P1.27-V-M-1",
+          "U13",
+          {
+            "Manufacturer Part": "MTP315-1103S2",
+            "Manufacturer": "MINTRON(明硕)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5142374"
+          }
+        ]
+      ],
+      "updateTime": 1774877830,
+      "createTime": 1772268185,
+      "histories": [],
+      "created_at": "2026-02-28 16:43:05",
+      "updated_at": "2026-03-30 21:37:10"
+    },
+    {
+      "uuid": "f6366d47d75fd36c129a7dcf873e4077",
+      "title": "PCB",
+      "filename": "PCB.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "398691f1f785460098bbe5ee6590333c": 15,
+        "60d3c7ba889b400dac17bf160af0206d": 1,
+        "f8151fdc728a41ebbc304e11d39e5437": 7,
+        "7324d59d8bf541f3aa7e12001319e1da": 1,
+        "4aedd9273b53440f9c9ef6a500aa4c27": 1,
+        "5cafa9ae5a9e4b2ab529c9f08b47eb94": 1,
+        "f6fafc4397434855992b52eea5ba66e8": 2,
+        "36b1306a115341f4b4d9407fb34974e0": 1,
+        "ba9bffdcf8b34dcd850516172f909e8d": 8,
+        "84a7c9c8ee21499ba71b8a8010c59e09": 1,
+        "29133c71fa564aaea7b99b129de2b052": 1,
+        "7b706fa666744f94a830dffb572df5db": 10,
+        "99f031ef5ff5484e89ea67344fc362b9": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "HDR-M-2.54_1x3",
+          1,
+          "HDR-M-2.54_1X3",
+          "J1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C180248"
+          }
+        ],
+        [
+          "LED-0603_G",
+          9,
+          "LED0603_GREEN",
+          "LED1,LED2,LED3,LED4,LED5,LED6,LED7,LED8,LED9",
+          {
+            "Manufacturer Part": "19-217/GHC-YR1S2/3T",
+            "Manufacturer": "EVERLIGHT(台湾亿光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C72043"
+          }
+        ],
+        [
+          "1k",
+          2,
+          "R0603",
+          "R1,R2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "HC-RJ45-058-1-4",
+          1,
+          "RJ45-TH_HC-RJ45-058-1-4",
+          "RJ1",
+          {
+            "Manufacturer Part": "HC-RJ45-058-1-4",
+            "Manufacturer": "HCTL(华灿天禄)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C3000196"
+          }
+        ],
+        [
+          "CD4017BM",
+          1,
+          "SOIC-16",
+          "U1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ]
+      ],
+      "updateTime": 1774877965,
+      "createTime": 1772350190,
+      "histories": [],
+      "created_at": "2026-03-01 15:29:50",
+      "updated_at": "2026-03-30 21:39:25"
+    }
+  ],
+  "sort": [
+    "5cc0a8f753268327ee97c34a4730bb1c",
+    "40356475eeebd04d63f2224dc42a5d6c"
+  ],
+  "title": "RJ45_Tester_selfboost",
+  "foldername": "RJ45_Tester_selfboost",
+  "schfilename": "RJ45_Tester_selfboost.json",
+  "schfilemtime": 1774877830504
+}
